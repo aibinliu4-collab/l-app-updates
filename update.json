@@ -1,9 +1,9 @@
 {
   "app": "L",
-  "latestVersionCode": 5,
-  "latestVersionName": "0.5.0",
-  "downloadUrl": "",
-  "sha256": "",
-  "notes": "",
+  "latestVersionCode": 7,
+  "latestVersionName": "0.6.0",
+  "downloadUrl": "https://raw.githubusercontent.com/aibinliu4-collab/l-app-updates/main/L-0.6.0.apk.b64",
+  "sha256": "b593ff43b184576e41c505e22be4b63db985cf559b574b068b327cc312484ae8",
+  "notes": "返回修复、强玻璃界面、白噪音真实录音、收藏编辑与清理、底部导航和状态栏修复、设置内检查更新",
   "publishedAt": "2026-12-17"
 }
